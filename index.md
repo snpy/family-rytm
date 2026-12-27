@@ -2,6 +2,13 @@
 layout: default
 title: Family Rytm support
 ---
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.svg">
+    <img alt="Family Rytm" src="assets/icon-light.svg" width="96" height="96">
+  </picture>
+</p>
+
 # Family Rytm support
 
 ## English
@@ -10,7 +17,7 @@ Family Rytm is a shared routine board for families. Add avatars and routines, se
 
 ### Does my data stay on this device?
 
-The app stores its data locally and does not sync it to other devices. Device backups may include app data, depending on your settings. See the [privacy policy](privacy-policy.html).
+The app stores its data locally and does not sync it to other devices. Device backups may include app data, depending on your settings. See the [privacy policy](https://snpy.github.io/family-rytm/privacy-policy.html).
 
 ### How do I delete or reset my data?
 
@@ -30,7 +37,7 @@ Family Rytm to wspólna tablica rutyn dla rodziny. Dodawaj awatary i rutyny, spr
 
 ### Czy dane zostają na tym urządzeniu?
 
-Aplikacja przechowuje dane lokalnie i nie synchronizuje ich między urządzeniami. Dane aplikacji mogą znaleźć się w kopiach zapasowych urządzenia, zależnie od ustawień. Zobacz [politykę prywatności](privacy-policy.html).
+Aplikacja przechowuje dane lokalnie i nie synchronizuje ich między urządzeniami. Dane aplikacji mogą znaleźć się w kopiach zapasowych urządzenia, zależnie od ustawień. Zobacz [politykę prywatności](https://snpy.github.io/family-rytm/privacy-policy.html).
 
 ### Jak usunąć lub wyzerować dane?
 
