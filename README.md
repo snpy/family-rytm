@@ -1,11 +1,18 @@
-# Family Rytm
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.svg">
+    <img alt="Family Rytm" src="assets/icon-light.svg" width="128" height="128">
+  </picture>
+</p>
 
-Public support and privacy pages for the Family Rytm app (iOS and iPadOS), published at
-https://snpy.github.io/family-rytm/.
+<h1 align="center">Family Rytm</h1>
 
-- [Support](index.md)
-- [Privacy policy](privacy-policy.md)
+<p align="center">A shared routine board for families.</p>
+
+<p align="center">
+  <a href="https://snpy.github.io/family-rytm/">Website</a> ·
+  <a href="https://github.com/snpy/family-rytm/issues">Support</a> ·
+  <a href="privacy-policy.md">Privacy</a>
+</p>
 
 Icon artwork terms and credits: [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
-
-Questions and bug reports: https://github.com/snpy/family-rytm/issues
