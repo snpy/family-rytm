@@ -7,10 +7,35 @@
   <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
   <meta property="og:image" content="{{ '/assets/og-image.png' | absolute_url }}">
   <link rel="icon" href="{{ '/assets/icon-light.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/assets/icon-dark.svg' | relative_url }}" type="image/svg+xml" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
-  <main>{{ content }}</main>
+  <header class="site-header">
+    <div class="site-frame">
+      <a class="site-brand" href="{{ '/' | relative_url }}">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="{{ '/assets/icon-dark.svg' | relative_url }}">
+          <img src="{{ '/assets/icon-light.svg' | relative_url }}" width="48" height="48" alt="">
+        </picture>
+        {{ site.title | escape }}
+      </a>
+    </div>
+  </header>
+  <main class="site-frame">{{ content }}</main>
+  <footer class="site-footer">
+    <div class="site-frame">
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="{{ '/' | relative_url }}">Support</a></li>
+          <li><a href="{{ '/privacy-policy.html' | relative_url }}">Privacy policy</a></li>
+          <li><a href="{{ '/ASSETS-LICENSE.html' | relative_url }}">Assets licence</a></li>
+          <li><a href="https://github.com/snpy/family-rytm/issues">Report an issue</a></li>
+        </ul>
+      </nav>
+      <p>&copy; Marek Snopkowski Kramsoft</p>
+    </div>
+  </footer>
 </body>
 </html>

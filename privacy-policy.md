@@ -2,14 +2,9 @@
 layout: default
 title: Family Rytm privacy policy
 ---
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.svg">
-    <img alt="Family Rytm" src="assets/icon-light.svg" width="96" height="96">
-  </picture>
-</p>
-
 # Family Rytm privacy policy
+
+<section class="language-section" lang="en" markdown="1">
 
 ## English
 
@@ -27,7 +22,11 @@ If you use Face ID or Touch ID, the operating system handles authentication loca
 
 You can delete individual routines and avatars in the app. To remove the app's local data, delete the app from your device; check your device backups separately. Keychain items may persist after app deletion. To remove the admin PIN, use Settings > Admin PIN > Remove PIN while you have access to the app.
 
-Contact: https://github.com/snpy/family-rytm/issues
+[Contact support](https://github.com/snpy/family-rytm/issues)
+
+</section>
+
+<section class="language-section" lang="pl" markdown="1">
 
 ## Polski
 
@@ -45,4 +44,6 @@ Face ID i Touch ID są obsługiwane lokalnie przez system przy blokadzie dla dor
 
 Poszczególne rutyny i awatary można usunąć w aplikacji. Aby usunąć lokalne dane aplikacji, usuń ją z urządzenia; osobno sprawdź kopie zapasowe. Elementy pęku kluczy mogą pozostać po usunięciu aplikacji. Aby usunąć PIN dorosłego, wybierz Ustawienia > PIN dorosłego > Usuń PIN, gdy masz dostęp do aplikacji.
 
-Kontakt: https://github.com/snpy/family-rytm/issues
+[Kontakt z pomocą](https://github.com/snpy/family-rytm/issues)
+
+</section>

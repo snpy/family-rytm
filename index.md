@@ -2,14 +2,9 @@
 layout: default
 title: Family Rytm support
 ---
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.svg">
-    <img alt="Family Rytm" src="assets/icon-light.svg" width="96" height="96">
-  </picture>
-</p>
-
 # Family Rytm support
+
+<section class="language-section faq" lang="en" markdown="1">
 
 ## English
 
@@ -29,7 +24,11 @@ If available, use Face ID or Touch ID on the lock screen to open settings, then 
 
 ### Contact
 
-Open an issue: https://github.com/snpy/family-rytm/issues. Please do not include PINs, photos or private household details in a public issue.
+[Open an issue](https://github.com/snpy/family-rytm/issues). Please do not include PINs, photos or private household details in a public issue.
+
+</section>
+
+<section class="language-section faq" lang="pl" markdown="1">
 
 ## Polski
 
@@ -49,4 +48,6 @@ Jeśli to możliwe, użyj Face ID lub Touch ID na ekranie blokady, aby otworzyć
 
 ### Kontakt
 
-Zgłoś problem: https://github.com/snpy/family-rytm/issues. Nie umieszczaj PIN-ów, zdjęć ani prywatnych informacji o domu w publicznym zgłoszeniu.
+[Zgłoś problem](https://github.com/snpy/family-rytm/issues). Nie umieszczaj PIN-ów, zdjęć ani prywatnych informacji o domu w publicznym zgłoszeniu.
+
+</section>
