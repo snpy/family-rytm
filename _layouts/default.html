@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title | escape }}</title>
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:image" content="{{ '/assets/og-image.png' | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/icon-light.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <a href="{{ '/' | relative_url }}" aria-label="Family Rytm home">
+      <picture>
+        <source srcset="{{ '/assets/icon-dark.svg' | relative_url }}" media="(prefers-color-scheme: dark)">
+        <img src="{{ '/assets/icon-light.svg' | relative_url }}" alt="" width="64" height="64">
+      </picture>
+      <span>Family Rytm</span>
+    </a>
+  </header>
+  <main>{{ content }}</main>
+</body>
+</html>

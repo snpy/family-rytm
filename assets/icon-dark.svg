@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="1024" height="1024" viewBox="0 0 1024 1024" color-interpolation="sRGB">
+  <title>Family Rytm • Dark</title>
+  <desc>A large bird curves around a chick. Each profile and eye can be selected independently. The square background extends to all four edges.</desc>
+  <defs>
+    <linearGradient id="field" gradientUnits="userSpaceOnUse" x1="155" y1="0" x2="840" y2="1024">
+      <stop offset="0" stop-color="#292E42"/>
+      <stop offset=".54" stop-color="#1C1F30"/>
+      <stop offset="1" stop-color="#151723"/>
+    </linearGradient>
+    <linearGradient id="plumage" gradientUnits="userSpaceOnUse" x1="401" y1="150" x2="505" y2="875">
+      <stop offset="0" stop-color="#B9D2FF"/>
+      <stop offset=".54" stop-color="#92AFFF"/>
+      <stop offset="1" stop-color="#788DFD"/>
+    </linearGradient>
+    <linearGradient id="down" gradientUnits="userSpaceOnUse" x1="622" y1="429" x2="729" y2="781">
+      <stop offset="0" stop-color="#DDFDA4"/>
+      <stop offset=".54" stop-color="#BBF695"/>
+      <stop offset="1" stop-color="#8DE6B1"/>
+    </linearGradient>
+  </defs>
+  <g inkscape:groupmode="layer" inkscape:label="Background" id="background">
+    <rect id="square" width="1024" height="1024" fill="url(#field)"/>
+  </g>
+  <g inkscape:groupmode="layer" transform="translate(-17 -33) scale(1.05)" inkscape:label="Parent" id="parent">
+    <path id="parent-profile" fill="url(#plumage)" d="M 534,150
+       C 626,150 696,204 725,282
+       L 799,315
+       C 807,318.5 806.7,329 798,332
+       C 748,347.5 718,364.5 697,392.62
+       A 206,206 0 0 0 551.36,437.91
+       L 488,446
+       C 452,450.6 438,491 463.5,516.5
+       L 484.08,537.08
+       C 478.18,556.18 475,577 475,598
+       C 475,711.77 567.23,804 681,804
+       C 721,804 759,792.6 790,772.8
+       C 724,837 629,873 527,873
+       C 319,873 165,700 165,509
+       C 165,325 342,150 534,150 Z"/>
+    <circle id="parent-eye" cx="618" cy="307" r="34" fill="#1A1D30"/>
+  </g>
+  <g inkscape:groupmode="layer" transform="translate(-17 -33) scale(1.05)" inkscape:label="Chick" id="chick">
+    <path id="chick-profile" fill="url(#down)" d="M 681,420
+       A 178,178 0 1 1 516.7,529.52
+       L 483.3,496.1
+       C 476.3,489.1 480.3,475.5 491.2,474.1
+       L 563.49,464.3
+       A 178,178 0 0 1 681,420 Z"/>
+    <circle id="chick-eye" cx="623" cy="510" r="28" fill="#1A1D30"/>
+  </g>
+</svg>

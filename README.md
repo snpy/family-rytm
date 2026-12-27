@@ -6,4 +6,6 @@ https://snpy.github.io/family-rytm/.
 - [Support](index.md)
 - [Privacy policy](privacy-policy.md)
 
+Icon artwork terms and credits: [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
+
 Questions and bug reports: https://github.com/snpy/family-rytm/issues
