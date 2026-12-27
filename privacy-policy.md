@@ -1,3 +1,7 @@
+---
+layout: default
+title: Family Rytm privacy policy
+---
 # Family Rytm privacy policy
 
 ## English
