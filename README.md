@@ -12,7 +12,8 @@
 <p align="center">
   <a href="https://snpy.github.io/family-rytm/">Website</a> ·
   <a href="https://github.com/snpy/family-rytm/issues">Support</a> ·
-  <a href="privacy-policy.md">Privacy</a>
+  <a href="https://snpy.github.io/family-rytm/privacy-policy.html">Privacy</a> ·
+  <a href="https://snpy.github.io/family-rytm/ASSETS-LICENSE.html">Assets licence</a>
 </p>
 
-Icon artwork terms and credits: [ASSETS-LICENSE.md](ASSETS-LICENSE.md).
+Icon artwork terms and credits: [assets licence](https://snpy.github.io/family-rytm/ASSETS-LICENSE.html).
